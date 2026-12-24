@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.1"
+  version: "0.11.0"
 
 recipe:
   name: iceoryx2-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/eclipse-iceoryx/iceoryx2/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: f6ad9608f61b93e7578645ef738c3b56ea980761f8765ee47aa49423cb12d763
+  sha256: 7d4a8dbfd192f21795ce2da1a7aa0ac184280fb697b62398bdde99b815c9fc5b
 
 build:
   number: 0
